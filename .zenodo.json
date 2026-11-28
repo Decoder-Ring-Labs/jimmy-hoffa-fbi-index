@@ -1,0 +1,51 @@
+{
+  "title": "Jimmy Hoffa FBI File (HOFFEX, Parts 1-18): Full LightOnOCR Text and Page-Provenance Index",
+  "upload_type": "dataset",
+  "description": "Full LightOnOCR-cleaned text and document-level archival index of all 756 segmented records (1,878 pages; 2,172,182 characters; 354,131 words) from Parts 1-18 of the FBI Vault Jimmy Hoffa (HOFFEX) FOIA release. All 1,878 pages in the official FBI Vault PDFs contain zero embedded searchable text; this release restores full-text searchability with exact page-to-PDF provenance. Published by Decoder Ring Labs, LLC (The Octopus Files). Canonical cabinet guide: https://theoctopusfiles.com/cabinets/hoffa/ | Open datasets hub: https://theoctopusfiles.com/datasets/ | Website: https://theoctopusfiles.com/",
+  "creators": [
+    {
+      "name": "Billiot, Joseph",
+      "affiliation": "Decoder Ring Labs, LLC (The Octopus Files)"
+    }
+  ],
+  "keywords": [
+    "FOIA",
+    "FBI Vault",
+    "Jimmy Hoffa",
+    "HOFFEX",
+    "declassified documents",
+    "OCR",
+    "LightOnOCR",
+    "historical archives",
+    "The Octopus Files"
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://theoctopusfiles.com/cabinets/hoffa/",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://theoctopusfiles.com/datasets/jimmy-hoffa-fbi/",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/jdbillio/jimmy-hoffa-fbi-index",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://theoctopusfiles.com/",
+      "relation": "isPartOf",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Underlying U.S. federal government records are public domain (17 U.S.C. \u00a7 105). Segmentation, titles, page provenance, and cleaned OCR dataset licensed CC BY 4.0 by Decoder Ring Labs, LLC."
+}
