@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Jimmy Hoffa FBI File Index (HOFFEX, Parts 1–18)"
+message: "If you use this archival index, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Decoder Ring Labs, LLC"
+    website: "https://decoderringlabs.com"
+repository-code: "https://github.com/Decoder-Ring-Labs/jimmy-hoffa-fbi-index"
+url: "https://theoctopusfiles.com/cabinets/hoffa/"
+license: CC-BY-4.0
